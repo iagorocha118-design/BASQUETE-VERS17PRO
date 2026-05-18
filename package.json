@@ -1,0 +1,7 @@
+{
+  "name": "ebasket-v17-premium-real",
+  "private": true,
+  "scripts": {
+    "build": "echo ready"
+  }
+}
